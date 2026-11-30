@@ -1,0 +1,230 @@
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "?"]
+[White "Schlenker, Rainer"]
+[Black "Sotillo, Angel"]
+[Result "0-1"]
+[ECO "A00"]
+[PlyCount "128"]
+[EventDate "1977.09.??"]
+
+1. e3 c5 2. b3 g6 3. Bb2 Nf6 4. h4 Bg7 5. Nh3 d6 6. Be2 Nc6 7. g4 e5 8. Nc3 Be6
+9. g5 Nd5 10. Bf3 Nxc3 11. dxc3 Qd7 12. Bg2 d5 13. Qe2 O-O-O 14. O-O-O Qe7 15.
+f4 Kb8 16. Nf2 h5 17. Rd2 Rhe8 18. Rhd1 e4 19. Qb5 a6 20. Qb6 Qc7 21. Qxc7+
+Kxc7 22. c4 Bxb2+ 23. Kxb2 d4 24. Nxe4 dxe3 25. Rxd8 Rxd8 26. Re1 Nd4 27. Rxe3
+Nf5 28. Re2 b6 29. Bh3 Nd4 30. Re3 Bxh3 31. Rxh3 Re8 32. Nc3 Kc6 33. Rh2 Re3
+34. Nd5 Re2 35. Rxe2 Nxe2 36. f5 gxf5 37. Ne7+ Kd6 38. Nxf5+ Ke5 39. Nh6 Ke6
+40. Ng8 Kf5 41. Nf6 Nf4 42. c3 Kg6 43. Nd5 Kf5 44. b4 Ng2 45. Nxb6 Nxh4 46.
+bxc5 Ng6 47. Nd5 Ne5 48. Kc2 h4 49. Kd1 h3 50. Ne3+ Kxg5 51. Nf1 Kg4 52. Ke2 f5
+53. Kf2 Nd3+ 54. Kg1 Nxc5 55. Ne3+ Kf4 56. Nf1 Kf3 57. Kh2 Kf2 58. Ng3 f4 59.
+Nh5 f3 60. Ng3 Ke1 61. Kxh3 f2 62. Kg2 Nd3 63. Kf3 Nc1 64. a3 Ne2 0-1
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "2"]
+[White "Fritz"]
+[Black "Mateu Palau, F Xavier"]
+[Result "1-0"]
+[ECO "A37"]
+[PlyCount "93"]
+[EventDate "1977.09.??"]
+
+1. Nf3 c5 2. g3 Nc6 3. Bg2 g6 4. O-O Bg7 5. c4 d6 6. Nc3 e5 7. d3 Nge7 8. Rb1
+O-O 9. a3 a5 10. Ne1 f5 11. f4 Be6 12. Nd5 Rb8 13. Bd2 b5 14. cxb5 Nd4 15. Bxa5
+Nxd5 16. Bxd8 Rfxd8 17. Nc2 Nxc2 18. Qxc2 Ne3 19. Qa4 e4 20. Qa5 Bd4 21. Kh1
+Ra8 22. Qd2 d5 23. Rfc1 Rdb8 24. Rc3 Rxb5 25. dxe4 Bxc3 26. Qxe3 d4 27. Qc1
+Rab8 28. b4 Ba2 29. exf5 Bxb1 30. Qxb1 cxb4 31. axb4 Rxf5 32. Qa2+ Kh8 33. Be4
+Rf6 34. Qd5 Rxb4 35. Qe5 Rbb6 36. Bd5 Kg7 37. g4 Kf8 38. g5 Rf5 39. Qh8+ Ke7
+40. Qxh7+ Kd8 41. Qg8+ Ke7 42. Qg7+ Ke8 43. Qc7 Rb1+ 44. Kg2 Rxd5 45. Qc6+ Rd7
+46. Qxg6+ Kd8 47. Qxb1 1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "2"]
+[White "Mendoza Contreras, Lucas E"]
+[Black "Schlenker, Rainer"]
+[Result "0-1"]
+[ECO "B06"]
+[PlyCount "53"]
+[EventDate "1977.09.??"]
+[Source "Opening Master"]
+[SourceDate "2010.09.01"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 c6 4. Nf3 d6 5. a4 Nh6 6. Bc4 f6 7. O-O Nf7 8. h3 O-O
+9. Re1 Na6 10. Bf4 Nb4 11. Qd2 Kh8 12. Rad1 d5 13. exd5 Nxd5 14. Bxd5 cxd5 15.
+Nb5 g5 16. Bc7 Qd7 17. Qb4 g4 18. Rxe7 gxf3 19. Rxd7 Bxd7 20. g4 Ng5 21. Kh2
+Rae8 22. Re1 Re2 23. Nd6 Rxf2+ 24. Kh1 Nxh3 25. Qb3 Bxg4 26. Qxd5 Rg2 27. Rf1 {
+(...38)} 0-1
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "4"]
+[White "Eslon, Jaan"]
+[Black "Meyer"]
+[Result "1-0"]
+[ECO "B20"]
+[PlyCount "61"]
+[EventDate "1977.09.??"]
+
+1. e4 c5 2. d3 Nf6 3. f4 Nc6 4. g3 d5 5. e5 Ng4 6. h3 Nh6 7. g4 e6 8. Nf3 f6 9.
+exf6 gxf6 10. Bg2 f5 11. g5 Nf7 12. h4 Bd6 13. Nc3 d4 14. Ne2 Qc7 15. O-O Ne7
+16. c3 Ng6 17. cxd4 Nxf4 18. Nxf4 Bxf4 19. dxc5 Qxc5+ 20. d4 Qd6 21. Bxf4 Qxf4
+22. d5 O-O 23. Qd4 Qg3 24. Rae1 Rd8 25. Qf6 Rxd5 26. h5 Bd7 27. h6 Kf8 28. Qg7+
+Ke7 29. Qxh7 Rh8 30. Qg7 Bc6 31. Qf6+ 1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "4"]
+[White "Taeger, Winfried"]
+[Black "Van Baarle, John C"]
+[Result "0-1"]
+[ECO "B06"]
+[PlyCount "82"]
+[EventDate "1977.09.??"]
+
+1. e4 c6 2. d4 g6 3. c4 d5 4. e5 Be6 5. Nc3 dxc4 6. Nge2 Bd5 7. h4 e6 8. h5 g5
+9. h6 Nxh6 10. Ng3 Nf5 11. Nxf5 exf5 12. f4 g4 13. Qc2 Be6 14. Be3 Na6 15. a3
+Nc7 16. g3 Nd5 17. Nxd5 cxd5 18. b3 b5 19. Kf2 Be7 20. bxc4 bxc4 21. Rb1 Qd7
+22. Be2 Kf8 23. Rh5 Bxa3 24. Bxg4 fxg4 25. f5 Ke8 26. fxe6 fxe6 27. Rbh1 Rb8
+28. Bc1 Bxc1 29. Qg6+ Qf7+ 30. Qxf7+ Kxf7 31. Rxc1 Kg6 32. Rhh1 Rb2+ 33. Ke3
+Rb3+ 34. Ke2 Rf8 35. Ra1 Rb2+ 36. Ke1 Rfb8 37. Rh4 Rb1+ 38. Rxb1 Rxb1+ 39. Kd2
+h5 40. Ke3 a5 41. Kf4 Rf1+ 0-1
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "6"]
+[White "Steinbacher, Mathias"]
+[Black "Van Baarle, John C"]
+[Result "1-0"]
+[ECO "E30"]
+[PlyCount "55"]
+[EventDate "1977.09.??"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 c5 5. d5 d6 6. e3 Bxc3+ 7. bxc3 e5 8. Bd3
+Nbd7 9. f3 Nf8 10. Qd2 Ng6 11. e4 h6 12. Be3 Nh5 13. Ne2 Qf6 14. O-O Ngf4 15.
+Ng3 g5 16. Nxh5 Nxh5 17. g3 Bh3 18. Rf2 Qg7 19. Kh1 Rg8 20. Qb2 Bc8 21. Qb5+
+Kd8 22. Rb1 Nf6 23. Qa5+ Ke7 24. Qc7+ Nd7 25. Bc2 Qf8 26. f4 f6 27. fxe5 Ke8
+28. e6 1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "7"]
+[White "Bohm, Martin"]
+[Black "Vila Sala, Salvador"]
+[Result "1-0"]
+[ECO "A02"]
+[PlyCount "41"]
+[EventDate "1977.09.??"]
+[Source "Opening Master"]
+[SourceDate "2010.09.01"]
+
+1. f4 Nf6 2. Nf3 c5 3. e3 g6 4. Be2 Bg7 5. O-O d5 6. d3 O-O 7. Qe1 Nc6 8. a4
+Qc7 9. a5 e5 10. fxe5 Nxe5 11. Ra4 Bd7 12. Rf4 Rae8 13. Ng5 Qd6 14. Qg3 h6 15.
+Nh3 g5 16. R4f2 Qe6 17. Rxf6 Bxf6 18. Nf4 Qc6 19. Nxd5 Qxd5 20. Rxf6 Kg7 21.
+Nc3 1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "7"]
+[White "Gonzalez Rodriguez, Jorge A"]
+[Black "Castro Rojas, Oscar H"]
+[Result "0-1"]
+[ECO "A01"]
+[PlyCount "87"]
+[EventDate "1977.09.??"]
+
+1. b3 e5 2. Bb2 Nc6 3. e3 d5 4. Bb5 Bd6 5. Nf3 Qe7 6. d4 exd4 7. Nxd4 Bd7 8.
+Nxc6 bxc6 9. Bxg7 Be5 10. Bxh8 Bxh8 11. c3 cxb5 12. Qxd5 Rb8 13. O-O Nf6 14.
+Qg5 b4 15. a3 Ne4 16. Qg8+ Qf8 17. Qxh7 Nxc3 18. Nxc3 bxc3 19. Rac1 a5 20. Rfd1
+Bg7 21. Qd3 Be6 22. Rxc3 Bxc3 23. Qxc3 Qxa3 24. Qxc7 Rc8 25. Qe5 Qxb3 26. Qh8+
+Ke7 27. Qh4+ f6 28. Qh7+ Bf7 29. Qe4+ Kf8 30. Qd4 Qd5 31. Qa1 Qe5 32. Qa3+ Qc5
+33. Qa4 Bg6 34. e4 Re8 35. h3 Rxe4 36. Qd7 Re2 37. Rf1 Re4 38. Qd8+ Kg7 39.
+Qd7+ Bf7 40. Qd2 a4 41. Ra1 Qe5 42. Qc1 Re2 43. g3 Qd4 44. Qf1 0-1
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "7"]
+[White "Oltra Caurin, Ramon"]
+[Black "Martin Gonzalez, Angel"]
+[Result "0-1"]
+[ECO "A37"]
+[PlyCount "114"]
+[EventDate "1977.09.??"]
+
+1. c4 g6 2. g3 Bg7 3. Bg2 d6 4. Nf3 e5 5. O-O c5 6. Nc3 Nc6 7. b3 Nge7 8. Bb2
+O-O 9. e3 h6 10. d3 Be6 11. Rc1 Qd7 12. Qd2 b6 13. e4 f5 14. Nd5 f4 15. h4 Rf7
+16. gxf4 Raf8 17. fxe5 Rxf3 18. Nf6+ R3xf6 19. exf6 Bxf6 20. Bxf6 Rxf6 21. f4
+Nd4 22. Rf2 Bh3 23. Qe3 Bg4 24. Re1 Kg7 25. Kh2 Nec6 26. Rg1 Qe7 27. Bh3 Nf5
+28. Qe1 Bxh3 29. Kxh3 Re6 30. Rfg2 Nfd4 31. Qg3 Rf6 32. Qg4 Ne6 33. Rf1 Qf8 34.
+Rgf2 Kh7 35. Kh2 Qf7 36. Kh1 Ng7 37. Kg1 Nd4 38. Kh1 Nh5 39. Kg1 Nxf4 40. Kh1
+Nh5 41. Rxf6 Nxf6 42. Qf4 Kg7 43. Qxd6 Qe6 44. Qc7+ Nd7 45. Qg3 Ne5 46. Kh2 Qd6
+47. Kg2 Ndc6 48. Rd1 Qd4 49. a3 Qd6 50. Rd2 a5 51. Rd1 Nd4 52. Rb1 Ne2 53. Qh2
+g5 54. hxg5 hxg5 55. Rd1 Nf4+ 56. Kh1 Nf3 57. Qb2+ Kg8 0-1
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "9"]
+[White "Martin Gonzalez, Angel"]
+[Black "Fritz"]
+[Result "1-0"]
+[ECO "B06"]
+[PlyCount "91"]
+[EventDate "1977.09.??"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 c6 4. Bc4 d6 5. Qf3 e6 6. Bf4 Nd7 7. O-O-O Qc7 8.
+Nge2 Ne7 9. h4 h5 10. Rhe1 a6 11. Qg3 e5 12. dxe5 dxe5 13. Bg5 b5 14. Bb3 Nc5
+15. Nd4 Bg4 16. f3 Bd7 17. Kb1 f6 18. Be3 O-O-O 19. Nde2 Ne6 20. Qf2 Kb7 21. g3
+Bh6 22. Bxh6 Rxh6 23. Nc1 Nd4 24. Nd3 Qb6 25. Re3 Rhh8 26. Rd2 Bc8 27. Nd1 c5
+28. c3 c4 29. cxd4 exd4 30. Re1 cxb3 31. axb3 b4 32. Rc2 Ka7 33. Rc4 a5 34. Qc2
+Rd7 35. Nc5 Rc7 36. Nf2 Rd8 37. Rc1 Rc6 38. Na4 Rxc4 39. Qxc4 Qd6 40. Qc7+ Bb7
+41. Qxa5+ Kb8 42. Nc5 Rc8 43. Qb5 Rc7 44. Nfd3 Nc8 45. Nxb4 Ka8 46. Nxb7 1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "10"]
+[White "Gonzalez Rodriguez, Jorge A"]
+[Black "Bohm, Martin"]
+[Result "1-0"]
+[ECO "C19"]
+[PlyCount "91"]
+[EventDate "1977.09.??"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Nf3 Nbc6 8.
+Bd3 c4 9. Be2 Bd7 10. a4 Qa5 11. Qd2 O-O-O 12. O-O f6 13. Ba3 Ng6 14. Bd6 Nce7
+15. Rfe1 Rde8 16. Bf1 h6 17. exf6 gxf6 18. h3 Nf5 19. Bh2 Qa6 20. Qc1 Reg8 21.
+Qa3 Qc6 22. Kh1 Rg7 23. Rab1 b6 24. Rb4 Be8 25. Reb1 Rb7 26. Rb5 a6 27. R5b4
+Nd6 28. Nd2 Kd8 29. Qb2 Nc8 30. Be2 Rg8 31. Nf3 Rbg7 32. Qc1 h5 33. Qe3 Nge7
+34. Nh4 Ng6 35. Nf3 Ke7 36. Bf1 Kf7 37. Bg3 Bd7 38. Nh4 Nxh4 39. Bxh4 Rg6 40.
+Be2 Rh8 41. Bf3 Qc7 42. Qe2 Rgh6 43. Re1 Qd8 44. Qe3 R6h7 45. Qf4 Qe7 46. Bxd5
+1-0
+
+[Event "Manresa op"]
+[Site "Manresa"]
+[Date "1977.??.??"]
+[Round "10"]
+[White "Mendoza Contreras, Lucas E"]
+[Black "Romero Leon, Antonio"]
+[Result "1-0"]
+[ECO "C02"]
+[PlyCount "79"]
+[EventDate "1977.09.??"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 Nc6 5. Bd3 cxd4 6. O-O f5 7. Re1 Be7 8. a3 h5
+9. Nbd2 Nh6 10. Nb3 Nf7 11. Nbxd4 g5 12. Bb5 Qc7 13. c4 dxc4 14. Qa4 Bd7 15.
+Nxf5 g4 16. Nxe7 gxf3 17. Nd5 exd5 18. e6 O-O-O 19. exd7+ Rxd7 20. g3 a6 21.
+Bf4 Qb6 22. Bxc6 Qxc6 23. Qc2 d4 24. Rac1 b5 25. Qf5 Qd5 26. Qf6 Rhd8 27. Qxa6+
+Qb7 28. Qf6 Qd5 29. Re6 Rd6 30. Rce1 R8d7 31. Bxd6 Nxd6 32. R1e5 Qc6 33. Qg5
+Kb7 34. Rc5 c3 35. bxc3 Qa6 36. Qd5+ Ka7 37. Qxd4 Qxa3 38. Rc7+ Ka8 39. Re8+
+Nxe8 40. Qe4+ 1-0
+
