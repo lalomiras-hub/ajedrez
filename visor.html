@@ -3943,6 +3943,21 @@ function layout(){
 addEventListener('resize',layout);
 
 /* ---------- Arranque ---------- */
+/* Descarga el PGN; si GitHub Pages aun no lo ha publicado, lo lee del repositorio */
+function rawGithubUrl(url){
+  const m=location.hostname.match(/^([^.]+)\.github\.io$/i); if(!m) return null;
+  const abs=new URL(url,location.href); if(abs.host!==location.host) return null;
+  const parts=abs.pathname.split('/').filter(Boolean); if(parts.length<2) return null;
+  const repo=parts.shift();
+  return `https://raw.githubusercontent.com/${m[1]}/${repo}/main/${parts.join('/')}`;
+}
+async function fetchPgn(url){
+  let status='';
+  try{ const r=await fetch(url,{cache:'no-cache'}); if(r.ok) return await r.text(); status='HTTP '+r.status; }catch(e){ status=e.message; }
+  const raw=rawGithubUrl(url);
+  if (raw){ try{ const r=await fetch(raw,{cache:'no-cache'}); if(r.ok) return await r.text(); }catch(e){} }
+  throw new Error(status);
+}
 async function init(){
   buildBoard(); layout();
   const gameIdx=(+params.get('game')||1)-1;
@@ -3954,8 +3969,7 @@ async function init(){
       loadText(txt,{type:'local',name:'partida.pgn'},0,null);
     } else if (params.get('pgn')){
       const url=params.get('pgn');
-      const res=await fetch(url,{cache:'no-cache'}); if(!res.ok) throw new Error('HTTP '+res.status);
-      loadText(await res.text(),{type:'url',url},gameIdx,null);
+      loadText(await fetchPgn(url),{type:'url',url},gameIdx,null);
     } else {
       loadText($('pgn-default').textContent,{type:'local',name:'ejemplo.pgn'},gameIdx,null);
     }
