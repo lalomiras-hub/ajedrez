@@ -1,0 +1,70 @@
+﻿[Event "Andorra op"]
+[Site "Andorra la Vella"]
+[Date "1986.??.??"]
+[Round "?"]
+[White "Estremera Panos, Sergio"]
+[Black "Izeta Txabarri, Felix"]
+[Result "1-0"]
+[ECO "D52"]
+[PlyCount "61"]
+[GameId "2364207098344075"]
+[EventDate "1986.06.??"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c6 5. Bg5 Nbd7 6. e3 Qa5 7. cxd5 Ne4 $5 8. dxe6 fxe6 9. Bh4 Bb4 10. Rc1 Nxc3 11. bxc3 Bxc3+ 12. Nd2 Nf6 (12... e5 13. Bc4 exd4 14. exd4 Nf6 {Tukmakov-Ljubojevic, 1984}) 13. Bd3 e5 14. O-O (14. dxe5 Ng4) 14... Bxd2 $2 (14... exd4) 15. Rc5 Qxa2 (15... b5 16. Bxf6 gxf6 17. Qh5+ Ke7 18. dxe5 $40) 16. Bc4 (16. Rxe5+) 16... Qb2 $2 (16... Bg4 17. Rxe5+ Kf8 18. f3 Qxc4 19. fxg4 Bxe3+ 20. Rxe3 $40) 17. Rxe5+ Kd8 (17... Kd7 18. Rg5 g6 19. Qf3 Rf8 20. Re5 $18) 18. Rg5 Bb4 19. Rxg7 Be7 20. Rxe7 $1 Kxe7 21. Qh5 Rf8 22. Qe5+ Kd8 23. Bxf6+ Rxf6 24. Qxf6+ Kc7 25. Qe5+ Kd8 26. Qd6+ Ke8 27. Bd3 Qb3 28. Bxh7 Be6 29. Bg6+ Bf7 30. Rb1 Qd5 31. Qf6 1-0
+
+[Event "Andorra op"]
+[Site "Andorra la Vella"]
+[Date "1986.??.??"]
+[Round "?"]
+[White "Estremera Panos, Sergio"]
+[Black "Tempone, Marcelo J"]
+[Result "0-1"]
+[ECO "A53"]
+[PlyCount "50"]
+[GameId "2364207098348172"]
+[EventDate "1986.06.??"]
+
+1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. e4 e5 5. d5 g6 6. Nge2 Bg7 7. Ng3 O-O 8. Be2 a5 9. O-O Nc5 10. Be3 h5 11. f3 Bd7 12. b3 h4 13. Nh1 Nh5 14. Nf2 b6 15. Nd3 f5 16. Nxc5 bxc5 17. exf5 gxf5 18. Rc1 Qf6 19. Nb5 Bxb5 20. cxb5 Bh6 21. Qd2 Bxe3+ 22. Qxe3 Rf7 23. a4 Rg7 24. Kh1 Ng3+ 25. hxg3 hxg3 0-1
+
+[Event "Andorra op"]
+[Site "Andorra la Vella"]
+[Date "1986.??.??"]
+[Round "?"]
+[White "Ferrer, M.."]
+[Black "Ochoa de Echagueen, Francisco Javier"]
+[Result "0-1"]
+[ECO "B74"]
+[PlyCount "56"]
+[GameId "2364207098348173"]
+[EventDate "1986.06.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Be2 g6 7. Be3 Bg7 8. O-O O-O 9. Nb3 Be6 10. f4 Rc8 11. f5 Bd7 12. g4 Ne5 13. g5 Rxc3 14. bxc3 Nxe4 15. fxg6 hxg6 16. Qe1 Nxc3 17. Bd4 Nxe2+ 18. Qxe2 Bh3 19. Rf2 a6 20. Qe4 Qc8 21. Re1 Qg4+ 22. Qxg4 Bxg4 23. Kg2 Rc8 24. Rb1 Be6 25. h4 Ng4 26. Rd2 Bxd4 27. Nxd4 Bxa2 28. Rb2 Ne3+ 0-1
+
+[Event "Andorra op"]
+[Site "Andorra la Vella"]
+[Date "1986.??.??"]
+[Round "?"]
+[White "Kuijf, Marinus"]
+[Black "Gallego Eraso, Francisco"]
+[Result "1-0"]
+[ECO "B56"]
+[PlyCount "47"]
+[GameId "2364207098348174"]
+[EventDate "1986.06.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Be3 Ng4 7. Bb5 Nxe3 8. fxe3 Bd7 9. O-O e6 10. Bxc6 bxc6 11. e5 Be7 12. exd6 Bxd6 13. Qh5 O-O 14. Ne4 Be7 15. Rad1 Qb6 16. Rf3 Be8 17. Rh3 h6 18. Rg3 Kh7 19. Rf1 c5 $4 20. Rf6 $1 Bxf6 21. Nxf6+ Kh8 22. Qg4 g5 23. Rh3 Kg7 24. Rxh6 1-0
+
+[Event "Andorra op"]
+[Site "Andorra la Vella"]
+[Date "1986.??.??"]
+[Round "?"]
+[White "Rey Ardid, Ramon"]
+[Black "Tempone, Marcelo J"]
+[Result "1/2-1/2"]
+[ECO "D03"]
+[PlyCount "47"]
+[GameId "2364207098348175"]
+[EventDate "1986.06.??"]
+
+1. d4 Nf6 2. Nf3 g6 3. Bg5 Bg7 4. Nbd2 d5 5. e3 c6 6. Bd3 O-O 7. O-O Bf5 8. Bxf5 gxf5 9. c4 Nbd7 10. Qb3 Qb6 11. Qc2 e6 12. c5 Qa6 13. b4 Ne4 14. Bf4 Rac8 15. a4 b6 16. Ra2 Qb7 17. Rc1 a5 18. Rb2 Qa7 19. cxb6 Qxb6 20. bxa5 Qa6 21. Qb3 Qxa5 22. Qb7 Nxd2 23. Rxd2 Qd8 24. Bd6 1/2-1/2
+
