@@ -1,0 +1,920 @@
+﻿[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "1"]
+[White "Cramling, Dan"]
+[Black "Campos Moreno, Javier"]
+[Result "1-0"]
+[ECO "A34"]
+[WhiteElo "2435"]
+[BlackElo "2410"]
+[PlyCount "86"]
+[EventDate "1986.07.??"]
+[Source "Opening Master"]
+[SourceDate "2010.09.01"]
+
+1. c4 Nf6 2. Nc3 c5 3. Nf3 e6 4. e3 d5 5. cxd5 exd5 6. d4 a6 7. Be2 c4 8. Ne5
+Bd6 9. O-O Nbd7 10. f4 b5 11. a4 b4 12. Nxd5 Nxd5 13. Bxc4 N7b6 14. Bb3 Bxe5
+15. fxe5 a5 16. e4 O-O 17. exd5 Nxd5 18. Qh5 Ba6 19. Rf2 Rc8 20. Qg4 Rc6 21.
+Bg5 Rg6 22. Bxd8 Rxg4 23. Bxd5 Rxd8 24. Bxf7+ Kh8 25. e6 Re4 26. Rd1 g6 27. Rc2
+Bc8 28. Rc6 Kg7 29. Rdc1 Bb7 30. Rc7 Rb8 31. Rd7 Ba8 32. Rf1 Bc6 33. Rc7 Bxa4
+34. Be8+ Kh6 35. Bxa4 Rxe6 36. d5 Re2 37. Rc2 Rxc2 38. Bxc2 b3 39. Bb1 Kg7 40.
+Re1 Rd8 41. Rd1 Rd6 42. Kf2 Kf6 43. Ke3 Ke5 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "1"]
+[White "Cramling, Pia"]
+[Black "Gil Reguera, Juan Carlos"]
+[Result "1/2-1/2"]
+[ECO "E10"]
+[WhiteElo "2400"]
+[BlackElo "2380"]
+[PlyCount "67"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. Nf3 e6 3. c4 c5 4. e3 Be7 5. Bd3 O-O 6. O-O d5 7. b3 cxd4 8. exd4
+b6 9. Bb2 Bb7 10. Qe2 Nc6 11. Nbd2 Rc8 12. Rfd1 Qc7 13. Rac1 Qf4 14. Bb1 Rfd8
+15. Nf1 Bf8 16. Ne3 dxc4 17. bxc4 Ne7 18. d5 exd5 19. Rd4 Qd6 20. Rcd1 g6 21.
+cxd5 Nexd5 22. Ng5 Qe7 23. Ne4 Nxe4 24. Rxe4 Nc3 25. Bxc3 Bxe4 26. Bb2 Rxd1+
+27. Qxd1 Bxb1 28. Nd5 Qe6 29. Nf6+ Kh8 30. Nh5+ Kg8 31. Nf6+ Kh8 32. Nh5+ Kg8
+33. Nf6+ Kh8 34. Nh5+ 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "1"]
+[White "Fernandez Garcia, Jose Luis"]
+[Black "Bellon Lopez, Juan Manuel"]
+[Result "1/2-1/2"]
+[ECO "B49"]
+[WhiteElo "2455"]
+[BlackElo "2430"]
+[PlyCount "114"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be2 a6 7. O-O Nf6 8.
+Be3 b5 9. Nxc6 dxc6 10. f4 Bb7 11. e5 Nd5 12. Nxd5 cxd5 13. c3 Bc5 14. Bxc5
+Qxc5+ 15. Qd4 Qxd4+ 16. cxd4 Rc8 17. Bd3 Rc6 18. Rac1 g6 19. Rxc6 Bxc6 20. Rc1
+Kd7 21. Kf2 h6 22. g4 h5 23. gxh5 Rxh5 24. Kg3 Bb7 25. h4 Rh8 26. Kg4 b4 27.
+Be2 Rc8 28. Rxc8 Bxc8 29. Kg5 Ke7 30. Kh6 Kf8 31. Bd3 a5 32. Bb5 Bb7 33. Kh7
+Bc8 34. Kh8 Bb7 35. Kh7 Bc8 36. Kh8 Bb7 37. a3 bxa3 38. bxa3 Bc8 39. Kh7 Bb7
+40. Kh8 Bc8 41. Kh7 Bb7 42. Kh6 Bc8 43. Kg5 Kg7 44. Be2 Bd7 45. h5 gxh5 46.
+Bxh5 Bb5 47. f5 Bd7 48. Bg4 Bc8 49. Bh3 Bd7 50. Bg4 Bc8 51. Bf3 Ba6 52. Bd1 Bb5
+53. Bf3 Ba6 54. Bd1 Bb5 55. Bg4 Bd7 56. Bh3 Bc8 57. Bf1 Bd7 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "1"]
+[White "Pomar Salamanca, Arturo"]
+[Black "Martin Gonzalez, Angel"]
+[Result "0-1"]
+[ECO "A30"]
+[PlyCount "112"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. Nf3 c5 2. c4 Nc6 3. d4 cxd4 4. Nxd4 g6 5. e3 Bg7 6. b3 Nxd4 7. exd4 d5 8.
+Bb2 Nh6 9. c5 O-O 10. Be2 b6 11. cxb6 Qxb6 12. Na3 Nf5 13. Nc2 Ba6 14. Bxa6
+Qxa6 15. Qe2 Qb6 16. Qd3 Rfc8 17. O-O e6 18. Rfd1 Rc6 19. Ne3 Rac8 20. h3 Nxe3
+21. fxe3 Rc2 22. Rac1 Qc7 23. a4 Bf8 24. Rf1 Bb4 25. Rfd1 Bd6 26. Qf1 Qb8 27.
+Qa6 R8c6 28. Qb5 Bh2+ 29. Kh1 Qg3 30. Qf1 Rc7 31. Ba3 Rf2 32. Qxf2 Qxf2 33.
+Kxh2 Qxe3 34. Rxc7 Qf4+ 35. Kh1 Qxc7 36. Bc5 a5 37. b4 axb4 38. Rb1 e5 39. Rxb4
+e4 40. Kg1 e3 41. Rb2 Qa5 42. Re2 Qc3 43. a5 Qc1+ 44. Kh2 Qd2 45. Rxd2 exd2 46.
+a6 d1=Q 47. a7 Qa4 48. Kg3 f6 49. Kf4 Kf7 50. Kf3 h5 51. g4 h4 52. Kf2 Ke6 53.
+Ke2 f5 54. Kf3 g5 55. Kg2 fxg4 56. hxg4 Qa2+ 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "1"]
+[White "Vehi Bach, Victor Manuel"]
+[Black "Rodriguez Vargas, Orestes"]
+[Result "0-1"]
+[ECO "C63"]
+[WhiteElo "2355"]
+[PlyCount "66"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 f5 4. Nc3 Nf6 5. d3 fxe4 6. Nxe4 d5 7. Ng3 Bd6 8. c4
+a6 9. Bxc6+ bxc6 10. c5 Bxc5 11. Nxe5 O-O 12. O-O Bd6 13. Nxc6 Qe8 14. Nd4 Ng4
+15. Nde2 Rb8 16. h3 Ne5 17. d4 Ng6 18. Qd3 a5 19. b3 Rb6 20. f4 Nh4 21. Qe3 Qg6
+22. Bd2 a4 23. b4 Bxb4 24. Bxb4 Rxb4 25. Qd2 Qb6 26. Rac1 Bf5 27. Nxf5 Nxf5 28.
+Rfd1 Re8 29. a3 Rb2 30. Rc2 Rxc2 31. Qxc2 Ne3 32. Qxa4 Qg6 33. g3 Qe4 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "2"]
+[White "Bellon Lopez, Juan Manuel"]
+[Black "Cramling, Dan"]
+[Result "1/2-1/2"]
+[ECO "B08"]
+[WhiteElo "2430"]
+[BlackElo "2420"]
+[PlyCount "32"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. Nf3 g6 2. e4 Bg7 3. d4 d6 4. Be2 Nf6 5. Nc3 O-O 6. h3 c6 7. a4 Nbd7 8. O-O
+e5 9. dxe5 dxe5 10. Bg5 Nc5 11. Qxd8 Rxd8 12. Nxe5 Re8 13. Nc4 Nfxe4 14. Nxe4
+Nxe4 15. Be3 Be6 16. c3 Bd5 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "2"]
+[White "Campos Moreno, Javier"]
+[Black "Cramling, Pia"]
+[Result "1-0"]
+[ECO "A65"]
+[WhiteElo "2405"]
+[BlackElo "2400"]
+[PlyCount "101"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 c5 4. d5 exd5 5. cxd5 d6 6. e4 g6 7. f3 Bg7 8. Bg5
+O-O 9. Nge2 h6 10. Be3 h5 11. Nc1 Re8 12. Be2 Nbd7 13. O-O Nh7 14. Bf2 a6 15.
+a4 Rb8 16. Qd2 Ne5 17. Rb1 a5 18. Nd3 f5 19. Nxe5 Bxe5 20. Bb5 Rf8 21. exf5
+Bxf5 22. Rbe1 Rc8 23. Bd3 Qg5 24. Be3 Qf6 25. Rf2 Rfe8 26. Rfe2 Re7 27. Bxf5
+gxf5 28. Bf2 Rce8 29. Nb5 f4 30. Qxa5 Kh8 31. Kh1 Rg8 32. Qd2 h4 33. h3 Qg5 34.
+Bg1 b6 35. Nc3 Nf6 36. Ne4 Nxe4 37. Rxe4 Reg7 38. R1e2 Qf5 39. Bh2 Rf7 40. Qe1
+Qf6 41. Qd2 Ra8 42. Rc4 Qg5 43. Ree4 Raf8 44. b4 Rf5 45. bxc5 bxc5 46. a5 Rb8
+47. a6 Rf7 48. Qc1 Rb2 49. Rc2 Rxc2 50. Qxc2 Bd4 51. Qa2 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "2"]
+[White "Gil Reguera, Juan Carlos"]
+[Black "Pomar Salamanca, Arturo"]
+[Result "1-0"]
+[ECO "D36"]
+[WhiteElo "2380"]
+[PlyCount "69"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. c4 e6 2. Nc3 d5 3. cxd5 exd5 4. d4 Nf6 5. Bg5 Be7 6. e3 c6 7. Qc2 O-O 8. Bd3
+h6 9. Bf4 Bd6 10. Nge2 Bxf4 11. Nxf4 Re8 12. O-O-O Nbd7 13. g4 Nf8 14. Rdg1 Ne6
+15. Nxe6 Bxe6 16. g5 hxg5 17. Rxg5 Ne4 18. Rg2 Nxc3 19. Qxc3 Qf6 20. Rhg1 Rac8
+21. Kb1 b6 22. Bc2 Kf8 23. Rxg7 Qxg7 24. Rxg7 Kxg7 25. e4 Rg8 26. a3 Kf8 27. e5
+Rg4 28. Qd2 Ke7 29. f4 Rcg8 30. f5 Bd7 31. Qh6 Rg1+ 32. Ka2 R1g2 33. Qf6+ Ke8
+34. e6 fxe6 35. fxe6 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "2"]
+[White "Vehi Bach, Victor Manuel"]
+[Black "Fernandez Garcia, Jose Luis"]
+[Result "1-0"]
+[ECO "C90"]
+[WhiteElo "2355"]
+[BlackElo "2455"]
+[PlyCount "71"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. a4
+b4 9. a5 d6 10. c3 Rb8 11. Bc4 Na7 12. d4 Bb7 13. Nbd2 bxc3 14. bxc3 exd4 15.
+Nxd4 g6 16. Qe2 c5 17. N4f3 Nb5 18. Qe3 Ng4 19. Qd3 Bh4 20. Rf1 Bf6 21. Bb2 Bc6
+22. Bd5 Bxd5 23. exd5 Nd4 24. cxd4 Rxb2 25. Qxa6 Bxd4 26. Nxd4 Rxd2 27. Nf3
+Rxd5 28. Qc4 Nf6 29. a6 Qa8 30. Rfb1 Nd7 31. Rb7 Nf6 32. h3 Rf5 33. Rb6 d5 34.
+Qb5 Ne4 35. a7 Nc3 36. Qc6 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "3"]
+[White "Cramling, Dan"]
+[Black "Vehi Bach, Victor Manuel"]
+[Result "1/2-1/2"]
+[ECO "A34"]
+[WhiteElo "2420"]
+[BlackElo "2355"]
+[PlyCount "112"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. c4 c5 2. Nf3 Nf6 3. Nc3 b6 4. e3 Bb7 5. d4 e6 6. d5 exd5 7. cxd5 d6 8. e4 a6
+9. a4 g6 10. g3 Bg7 11. Nd2 Qe7 12. Qe2 O-O 13. Bg2 Nbd7 14. O-O b5 15. axb5
+axb5 16. Rxa8 Rxa8 17. Qxb5 Ba6 18. Qc6 Qd8 19. Qxd6 Ne8 20. Qf4 g5 21. Qf3 Ne5
+22. Qe3 Bxf1 23. Bxf1 g4 24. Qxc5 Bh6 25. Nb3 Rc8 26. Qa7 Ra8 27. Qc5 Bxc1 28.
+Nxc1 Qg5 29. Qe3 Qxe3 30. fxe3 Rb8 31. b3 Nd6 32. Kf2 Rb4 33. Bg2 Kf8 34. Ke2
+f6 35. Kd1 Ke7 36. Kc2 Nf3 37. Nd3 Rb8 38. Bxf3 gxf3 39. Nf2 h5 40. Nb1 Rc8+
+41. Kd1 Ra8 42. Nd2 Ra1+ 43. Kc2 Nf7 44. Nd3 Ra2+ 45. Kc3 Nd6 46. Nxf3 Nxe4+
+47. Kd4 Nd2 48. Nxd2 Rxd2 49. h4 Rg2 50. Nf4 Rxg3 51. Nxh5 Rh3 52. Nf4 Rxh4 53.
+Kc5 Rh1 54. Ng6+ Kd7 55. Nf8+ Ke8 56. Ng6 Re1 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "3"]
+[White "Cramling, Pia"]
+[Black "Bellon Lopez, Juan Manuel"]
+[Result "1/2-1/2"]
+[ECO "D13"]
+[WhiteElo "2400"]
+[BlackElo "2430"]
+[PlyCount "36"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. Nf3 d5 2. c4 c6 3. d4 Nf6 4. cxd5 cxd5 5. Nc3 Nc6 6. Bf4 e6 7. e3 Bd6 8.
+Bxd6 Qxd6 9. Bd3 O-O 10. O-O Bd7 11. Rc1 Rac8 12. Qe2 e5 13. Nb5 Qb8 14. Nxe5
+Nxe5 15. dxe5 Qxe5 16. Nd4 Rxc1 17. Rxc1 Rc8 18. Rxc8+ Bxc8 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "3"]
+[White "Fernandez Garcia, Jose Luis"]
+[Black "Rodriguez Vargas, Orestes"]
+[Result "1/2-1/2"]
+[ECO "C84"]
+[WhiteElo "2455"]
+[PlyCount "29"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d4 exd4 6. O-O Be7 7. Re1 b5 8. e5
+Nxe5 9. Rxe5 d6 10. Re1 bxa4 11. Nxd4 Bd7 12. Qf3 O-O 13. Nc6 Bxc6 14. Qxc6 Re8
+15. Nc3 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "3"]
+[White "Martin Gonzalez, Angel"]
+[Black "Gil Reguera, Juan Carlos"]
+[Result "1/2-1/2"]
+[ECO "B85"]
+[BlackElo "2380"]
+[PlyCount "49"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. f4 e6 7. Be2 Qc7 8. O-O
+Be7 9. Qe1 O-O 10. Qg3 Nc6 11. Be3 Bd7 12. Kh1 b5 13. e5 dxe5 14. fxe5 Nxe5 15.
+Bh6 Ne8 16. Bf4 Bd6 17. Ne4 Nc4 18. Nxd6 Ncxd6 19. Rad1 Qb6 20. Bxd6 Nxd6 21.
+Nxe6 Nf5 22. Rxf5 Bxe6 23. Rh5 Rad8 24. Bd3 g6 25. Rh4 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "3"]
+[White "Pomar Salamanca, Arturo"]
+[Black "Campos Moreno, Javier"]
+[Result "1/2-1/2"]
+[ECO "D27"]
+[BlackElo "2405"]
+[PlyCount "107"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. O-O a6 7. dxc5 Bxc5 8.
+Qxd8+ Kxd8 9. Rd1+ Nbd7 10. a3 b5 11. Be2 Ke7 12. b4 Bd6 13. Bb2 Bb7 14. Nbd2
+Rhc8 15. Rac1 e5 16. Rxc8 Rxc8 17. Rc1 Rxc1+ 18. Bxc1 g6 19. Bb2 e4 20. Nd4 Ne5
+21. f3 h5 22. Kf2 Bd5 23. h3 h4 24. Bc3 Bb7 25. Bb2 Ned7 26. Bd1 Nb6 27. Bc2
+Bg3+ 28. Ke2 exf3+ 29. gxf3 Nfd7 30. Ne4 Nc4 31. Bc1 Be5 32. a4 bxa4 33. Bxa4
+Bxe4 34. fxe4 Bd6 35. Nc6+ Kf6 36. Bb3 Nde5 37. Nxe5 Nxe5 38. Bd2 Nc6 39. e5+
+Kxe5 40. Bxf7 Bxb4 41. Bxg6 Bxd2 42. Kxd2 Ne7 43. Bc2 Nd5 44. Ke2 Nb4 45. Bg6
+a5 46. Be8 Ke4 47. Ba4 Nd5 48. Bc6 Ke5 49. Kf3 Nf6 50. Bb5 Kf5 51. Bc4 Kg5 52.
+Ke2 Nd7 53. Kd3 a4 54. Kc3 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "4"]
+[White "Bellon Lopez, Juan Manuel"]
+[Black "Pomar Salamanca, Arturo"]
+[Result "0-1"]
+[ECO "A45"]
+[WhiteElo "2430"]
+[PlyCount "108"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. Bg5 e6 3. Nd2 d5 4. e3 Be7 5. Bd3 Nbd7 6. f4 b6 7. Qf3 Bb7 8. Nh3
+c5 9. c3 Qc7 10. Nf2 a5 11. O-O O-O 12. Qh3 Rfe8 13. Nf3 Ba6 14. Bxa6 Rxa6 15.
+Ne5 Raa8 16. g4 Ne4 17. Nxe4 dxe4 18. Bxe7 Rxe7 19. g5 b5 20. Qg2 Qb7 21. Rad1
+c4 22. Ng4 Kh8 23. f5 exf5 24. Rxf5 g6 25. Rf4 Qd5 26. Nf6 Nxf6 27. gxf6 Re6
+28. Rdf1 Rg8 29. Qh3 g5 30. Rf5 Qd7 31. Qh6 Ree8 32. Kh1 Rg6 33. Qh5 Reg8 34.
+R1f2 b4 35. Rxa5 bxc3 36. bxc3 Qb7 37. Qe2 g4 38. Rh5 Qb6 39. Qxc4 Rxf6 40. Qf1
+Rf3 41. Rxf3 gxf3 42. Rh3 Rg2 43. Rg3 Rxg3 44. hxg3 Qh6+ 45. Kg1 Qxe3+ 46. Qf2
+Qc1+ 47. Kh2 Qd1 48. g4 e3 49. Qg3 Qc2+ 50. Kh3 Qe4 51. Qd6 Kg7 52. g5 e2 53.
+Qf6+ Kf8 54. d5 e1=Q 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "4"]
+[White "Campos Moreno, Javier"]
+[Black "Martin Gonzalez, Angel"]
+[Result "0-1"]
+[ECO "A56"]
+[WhiteElo "2405"]
+[PlyCount "66"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 c5 3. d5 a6 4. a4 e6 5. Nc3 exd5 6. cxd5 d6 7. e4 g6 8. f3 Bg7
+9. Bg5 h6 10. Be3 O-O 11. Nge2 Nbd7 12. Nc1 Re8 13. Be2 Nh7 14. Qd2 Ne5 15. O-O
+h5 16. Rb1 f5 17. b4 c4 18. N1a2 Nf6 19. h3 fxe4 20. Nxe4 Nxe4 21. fxe4 b5 22.
+Nc3 Bd7 23. a5 Nf7 24. Bd1 Qh4 25. Bf3 Rf8 26. Ne2 Rae8 27. Qe1 Qxe1 28. Rbxe1
+Ne5 29. Nf4 Bf6 30. Bd1 Bh4 31. Re2 Rf7 32. Rc2 Ref8 33. Be2 Bg5 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "4"]
+[White "Fernandez Garcia, Jose Luis"]
+[Black "Cramling, Dan"]
+[Result "1-0"]
+[ECO "B81"]
+[WhiteElo "2455"]
+[BlackElo "2420"]
+[PlyCount "113"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2009.11.30"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. g4 a6 7. g5 Nfd7 8. Be3
+b5 9. a3 Bb7 10. h4 Nb6 11. h5 N8d7 12. Rh3 Be7 13. g6 Bf6 14. Qg4 Qe7 15.
+gxf7+ Kxf7 16. f4 Rhc8 17. f5 Ne5 18. fxe6+ Kf8 19. Qg2 Rxc3 20. bxc3 Na4 21.
+Rg3 Nxc3 22. Bd3 Qc7 23. e7+ Qxe7 24. Nf5 Qc7 25. Bh6 Nxd3+ 26. cxd3 Qa5 27.
+Bd2 b4 28. Nxg7 Kf7 29. Qh3 Bc8 30. Qf1 Nxe4 31. dxe4 Qe5 32. Qc4+ Kf8 33. Nf5
+Bxf5 34. Rg8+ Ke7 35. Rxa8 Qxa1+ 36. Ke2 Bg4+ 37. Kf2 Bd4+ 38. Be3 Bxe3+ 39.
+Kxe3 Qg1+ 40. Kf4 Be6 41. Qc7+ Bd7 42. Qd8+ Ke6 43. Qg8+ Qxg8 44. Rxg8 bxa3 45.
+Rg3 h6 46. Rxa3 Bb5 47. Ra1 Be2 48. Ra2 Bb5 49. Rb2 Kf6 50. Rd2 Ke6 51. Ke3 Bc6
+52. Kd4 Be8 53. Ra2 Bb5 54. Rb2 Be8 55. Rb6 Kd7 56. Rb7+ Kc8 57. Rh7 {(...)}
+1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "4"]
+[White "Rodriguez Vargas, Orestes"]
+[Black "Gil Reguera, Juan Carlos"]
+[Result "1/2-1/2"]
+[ECO "D32"]
+[BlackElo "2380"]
+[PlyCount "30"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. Nf3 e6 3. c4 c5 4. e3 d5 5. Nc3 a6 6. cxd5 exd5 7. Be2 Nc6 8. O-O
+Bd6 9. dxc5 Bxc5 10. b3 O-O 11. Bb2 Bd6 12. Rc1 Bc7 13. Re1 Qd6 14. g3 Bh3 15.
+Na4 Ne4 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "4"]
+[White "Vehi Bach, Victor Manuel"]
+[Black "Cramling, Pia"]
+[Result "1-0"]
+[ECO "A57"]
+[WhiteElo "2355"]
+[BlackElo "2400"]
+[PlyCount "91"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. Nf3 b4 5. b3 d6 6. Nbd2 e5 7. e4 Be7 8. Bb2 Nbd7
+9. g3 a5 10. a4 g6 11. Bg2 O-O 12. O-O Ng4 13. Ne1 f5 14. Qe2 Bf6 15. Nd3 Nh6
+16. Rae1 Ra7 17. Ba1 Qe7 18. Kh1 Qg7 19. f4 exf4 20. Nxf4 Ne5 21. exf5 Nxf5 22.
+Ne4 Qh6 23. Nxf6+ Rxf6 24. Kg1 Re7 25. Ne6 Bxe6 26. dxe6 Nd4 27. Bxd4 Rxf1+ 28.
+Rxf1 cxd4 29. Qe4 Qe3+ 30. Qxe3 dxe3 31. Re1 Kg7 32. Bd5 Nd3 33. Rxe3 Nc5 34.
+g4 Kf6 35. Rf3+ Kg7 36. g5 h6 37. h4 hxg5 38. hxg5 Na6 39. Kf2 Nc5 40. Rf6 Nd3+
+41. Ke3 Ne5 42. Kd4 Rc7 43. c5 Rxc5 44. e7 Rc8 45. Rxd6 Nf7 46. Bxf7 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "5"]
+[White "Cramling, Dan"]
+[Black "Rodriguez Vargas, Orestes"]
+[Result "0-1"]
+[ECO "D34"]
+[WhiteElo "2420"]
+[PlyCount "76"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. c4 e6 2. Nc3 d5 3. d4 c5 4. Nf3 Nc6 5. cxd5 exd5 6. g3 Nf6 7. Bg2 Be7 8. O-O
+O-O 9. dxc5 d4 10. Na4 Bf5 11. Bf4 Be4 12. Rc1 Qd5 13. Qb3 Qh5 14. h3 Rad8 15.
+g4 Nxg4 16. hxg4 Qxg4 17. Bg3 Bd5 18. Qd3 Be4 19. Qb3 Bd5 20. Qd1 h5 21. Kh2 h4
+22. Bc7 Bg5 23. Ne1 Bxg2 24. Nxg2 h3 25. Ne1 Bxc1 26. Qxc1 Qxe2 27. Nc2 Rd5 28.
+Qd1 Qe4 29. f3 Qf5 30. b4 Re8 31. Qd2 Ne5 32. Bxe5 Qxe5+ 33. f4 Qf6 34. Rf2 d3
+35. Ne3 Rd4 36. Ng4 Qf5 37. Ne5 f6 38. Qe3 fxe5 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "5"]
+[White "Cramling, Pia"]
+[Black "Fernandez Garcia, Jose Luis"]
+[Result "1/2-1/2"]
+[ECO "A16"]
+[WhiteElo "2400"]
+[BlackElo "2455"]
+[PlyCount "72"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. Nf3 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. dxc3 Qxd1+ 7. Kxd1 Nd7
+8. Bc4 f6 9. a4 e5 10. a5 Nc5 11. Re1 a6 12. Kc2 Be6 13. Bxe6 Nxe6 14. Be3 Bc5
+15. Nd2 Bxe3 16. Rxe3 Ke7 17. Nc4 Rad8 18. g3 h5 19. h4 Rhe8 20. Rf1 Kf7 21.
+Ree1 Re7 22. Rd1 Red7 23. Rxd7+ Rxd7 24. f3 Nd8 25. Re1 Nc6 26. b4 Ke6 27. Nb2
+Ke7 28. Na4 Nd8 29. Nc5 Rd6 30. Re2 Rc6 31. Re1 Ne6 32. Nxb7 Kd7 33. Ra1 Kc8
+34. Nc5 Nxc5 35. bxc5 Rxc5 36. Kb3 Rb5+ 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "5"]
+[White "Gil Reguera, Juan Carlos"]
+[Black "Campos Moreno, Javier"]
+[Result "0-1"]
+[ECO "A34"]
+[WhiteElo "2380"]
+[BlackElo "2405"]
+[PlyCount "63"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. c4 c5 2. Nc3 b6 3. Nf3 Bb7 4. e3 e6 5. Be2 Nf6 6. O-O Be7 7. d4 cxd4 8. exd4
+d5 9. cxd5 Nxd5 10. Bb5+ Bc6 11. Bd3 Nd7 12. a3 O-O 13. Re1 Rc8 14. Ne4 Qc7 15.
+Bd2 N5f6 16. Ng3 Qb7 17. Qe2 Rcd8 18. Rac1 Rfe8 19. Bf4 Bxf3 20. gxf3 Nd5 21.
+Bd2 Bd6 22. Qe4 f5 23. Qh4 Nf8 24. Bb5 Ng6 25. Qh3 Ndf4 26. Qf1 Rf8 27. Bc6 Qe7
+28. Kh1 Qh4 29. Qc4 Rf6 30. Rg1 Nh3 31. Rg2 Ngf4 32. Re1 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "5"]
+[White "Martin Gonzalez, Angel"]
+[Black "Bellon Lopez, Juan Manuel"]
+[Result "1-0"]
+[ECO "B40"]
+[BlackElo "2430"]
+[PlyCount "71"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. e5 Nd5 7. Qg4 O-O 8.
+Bh6 g6 9. Qg3 d6 10. Bxf8 Qxf8 11. exd6 Bxd6 12. Qf3 Nxc3 13. bxc3 e5 14. Nb5
+Bc5 15. Nc7 e4 16. Qe2 Qg7 17. Qd2 Bb4 18. Qd8+ Bf8 19. Qd2 Bb4 20. O-O-O Nc6
+21. Nxa8 Be6 22. Kb1 Ba5 23. Bb5 Qe5 24. Ba4 Bxc3 25. Qd6 Qa5 26. Bb3 Bf6 27.
+Qd2 Bc3 28. Qe3 Ne5 29. Rd4 Bxb3 30. cxb3 Nd3 31. Rxe4 Qa3 32. Qe2 Bf6 33. Nc7
+Nc5 34. Re8+ Kg7 35. Re3 Qa5 36. Ne8+ 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "5"]
+[White "Pomar Salamanca, Arturo"]
+[Black "Vehi Bach, Victor Manuel"]
+[Result "1/2-1/2"]
+[ECO "E21"]
+[BlackElo "2355"]
+[PlyCount "51"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. Nf3 e6 3. c4 b6 4. Nc3 Bb4 5. Bd2 Bb7 6. g3 Nc6 7. a3 Bxc3 8. Bxc3
+Ne4 9. Qd3 Nxc3 10. Qxc3 Qf6 11. Rd1 Ne7 12. Bg2 c5 13. O-O Rc8 14. Ne5 Bxg2
+15. Kxg2 d6 16. Ng4 Qg6 17. Ne3 O-O 18. Qd3 Qh5 19. Rd2 Nc6 20. dxc5 dxc5 21.
+Rfd1 Qe5 22. Ng4 Qg5 23. h3 Rfd8 24. Qe3 Qe7 25. Ne5 Nd4 26. Nf3 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "6"]
+[White "Bellon Lopez, Juan Manuel"]
+[Black "Gil Reguera, Juan Carlos"]
+[Result "1-0"]
+[ECO "A75"]
+[WhiteElo "2430"]
+[BlackElo "2380"]
+[PlyCount "76"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 exd5 5. cxd5 d6 6. Nc3 g6 7. Bf4 a6 8. a4
+Bg7 9. e4 Bg4 10. Be2 O-O 11. O-O Re8 12. Nd2 Bxe2 13. Qxe2 Nh5 14. Be3 Nd7 15.
+Kh1 Bd4 16. g4 Nhf6 17. Bg5 Qe7 18. f3 Qf8 19. Nc4 Rab8 20. a5 h6 21. Bh4 Qe7
+22. Rae1 Ne5 23. Nb6 Ned7 24. Nca4 Nxb6 25. Nxb6 Qc7 26. Qd2 Nd7 27. Nxd7 Qxd7
+28. Qxh6 Bg7 29. Qd2 b6 30. Bg3 Qc7 31. Ra1 b5 32. h4 Kh7 33. h5 gxh5 34. Qh2
+Be5 35. Rg1 Qe7 36. Qxh5+ Kg7 37. Bxe5+ dxe5 38. Qf5 c4 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "6"]
+[White "Cramling, Dan"]
+[Black "Cramling, Pia"]
+[Result "1/2-1/2"]
+[ECO "B39"]
+[WhiteElo "2420"]
+[BlackElo "2400"]
+[PlyCount "55"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. Nf3 g6 2. d4 Bg7 3. c4 c5 4. e4 cxd4 5. Nxd4 Nc6 6. Be3 Nf6 7. Nc3 Ng4 8.
+Qxg4 Bxd4 9. Bxd4 Nxd4 10. O-O-O d6 11. Qg3 e5 12. f4 f6 13. h4 Be6 14. h5 g5
+15. fxg5 fxg5 16. c5 Rc8 17. Rxd4 exd4 18. Bb5+ Kf7 19. Rf1+ Kg8 20. cxd6 Rc5
+21. d7 dxc3 22. Qd6 cxb2+ 23. Kd2 Qa5+ 24. Ke3 Qc3+ 25. Bd3 Qc1+ 26. Kd4 Qc3+
+27. Ke3 Qc1+ 28. Kd4 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "6"]
+[White "Fernandez Garcia, Jose Luis"]
+[Black "Pomar Salamanca, Arturo"]
+[Result "0-1"]
+[ECO "B85"]
+[WhiteElo "2455"]
+[PlyCount "112"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 d6 3. d4 Nf6 4. Nc3 cxd4 5. Nxd4 Nc6 6. Be2 e6 7. O-O Be7 8. f4
+a6 9. Kh1 Qc7 10. Bf3 Bd7 11. a4 Rc8 12. Nb3 O-O 13. Be3 Na5 14. Nxa5 Qxa5 15.
+Qe1 Qc7 16. Qg3 Bc6 17. e5 dxe5 18. fxe5 Nd7 19. Bxc6 bxc6 20. Bf4 Rfd8 21. Ne4
+Nf8 22. Nd6 Bxd6 23. exd6 Qb6 24. Rad1 Rd7 25. Be5 Ng6 26. Bc3 c5 27. h4 h5 28.
+Rd2 Qc6 29. Rf4 Rcd8 30. Rc4 Rxd6 31. Rxd6 Rxd6 32. b4 Rd5 33. b5 Rd1+ 34. Kh2
+Qd5 35. Rf4 axb5 36. axb5 Rb1 37. b6 Qd1 38. Qg5 Rxb6 39. Ra4 Qd6+ 40. Kh3 e5
+41. Ra8+ Rb8 42. Rxb8+ Qxb8 43. g3 Qb1 44. Qd8+ Kh7 45. Qd5 Qxc2 46. Qxc5 f5
+47. Qe3 f4 48. Qf3 Qf5+ 49. g4 hxg4+ 50. Qxg4 Qd3+ 51. Kh2 Qxc3 52. Qh5+ Kg8
+53. Qxg6 Qg3+ 54. Qxg3 fxg3+ 55. Kxg3 Kf7 56. h5 Ke6 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "6"]
+[White "Rodriguez Vargas, Orestes"]
+[Black "Campos Moreno, Javier"]
+[Result "1/2-1/2"]
+[ECO "D36"]
+[BlackElo "2405"]
+[PlyCount "21"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Nf3 c6 6. cxd5 exd5 7. e3 Nbd7 8.
+Bd3 O-O 9. Qc2 Re8 10. O-O Ne4 11. Bxe7 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "6"]
+[White "Vehi Bach, Victor Manuel"]
+[Black "Martin Gonzalez, Angel"]
+[Result "0-1"]
+[ECO "A65"]
+[WhiteElo "2355"]
+[PlyCount "70"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. d5 h6 8. Be3 e6
+9. Qd2 exd5 10. cxd5 Re8 11. f3 Nh7 12. h4 h5 13. Nh3 a6 14. a4 Qxh4+ 15. Nf2
+Qe7 16. g4 hxg4 17. fxg4 Nd7 18. Rh3 Rb8 19. O-O-O b5 20. Rdh1 Ndf8 21. a5 Qd8
+22. Kb1 Qxa5 23. Bh6 Bd4 24. e5 Bxe5 25. Nfe4 b4 26. Nd1 c4 27. Bxf8 c3 28. Qe3
+Nxf8 29. Rh8+ Bxh8 30. Rxh8+ Kxh8 31. Qh6+ Nh7 32. Nf6 c2+ 33. Kxc2 Rxe2+ 34.
+Kb1 Rh2 35. Qxh2 Kg7 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "7"]
+[White "Campos Moreno, Javier"]
+[Black "Bellon Lopez, Juan Manuel"]
+[Result "1-0"]
+[ECO "A57"]
+[WhiteElo "2405"]
+[BlackElo "2430"]
+[PlyCount "75"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. e3 g6 6. Nc3 Bg7 7. Nf3 O-O 8. a4 Bb7
+9. e4 e6 10. Be2 exd5 11. exd5 axb5 12. Bxb5 Re8+ 13. Be2 Ne4 14. Nxe4 Rxe4 15.
+O-O d6 16. Bb5 Na6 17. Qd3 Rb4 18. Re1 Nc7 19. Bg5 Bf6 20. Bxf6 Qxf6 21. Bc6
+Bxc6 22. dxc6 Rxb2 23. Rad1 d5 24. Qa3 Rb4 25. Ne5 Raxa4 26. Qg3 Re4 27. Nxg6
+Rxe1+ 28. Rxe1 hxg6 29. Qxc7 Kg7 30. Qb7 Rb4 31. Qd7 Re4 32. Rd1 Re2 33. Rf1
+Qe6 34. Qb7 Qf5 35. Qd7 Qe5 36. c7 Re1 37. Qb5 d4 38. c8=Q 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "7"]
+[White "Cramling, Pia"]
+[Black "Rodriguez Vargas, Orestes"]
+[Result "1-0"]
+[ECO "A70"]
+[WhiteElo "2400"]
+[PlyCount "77"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 exd5 5. cxd5 g6 6. Nc3 Bg7 7. Bf4 d6 8. Qa4+
+Bd7 9. Qb3 Bc8 10. Qa4+ Bd7 11. Qb3 Qc7 12. e4 O-O 13. Nd2 a6 14. a4 Nh5 15.
+Be3 f5 16. exf5 gxf5 17. Be2 Be8 18. Nf3 h6 19. O-O Nd7 20. Rfe1 Ndf6 21. h3 f4
+22. Bd2 Bg6 23. Qc4 Nd7 24. Qb3 Bf6 25. a5 Rae8 26. Ra4 Re7 27. Bf1 Rxe1 28.
+Bxe1 Ne5 29. Ne4 Nxf3+ 30. Qxf3 Bxb2 31. Qg4 Kh7 32. Bd3 Rg8 33. Ng5+ Kh8 34.
+Bxg6 Nf6 35. Nf7+ Kg7 36. Qf5 Qe7 37. Bd2 Be5 38. Nxe5 dxe5 39. Bc3 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "7"]
+[White "Gil Reguera, Juan Carlos"]
+[Black "Vehi Bach, Victor Manuel"]
+[Result "1-0"]
+[ECO "A20"]
+[WhiteElo "2380"]
+[BlackElo "2355"]
+[PlyCount "112"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. c4 e5 2. g3 g6 3. d4 d6 4. Bg2 Nd7 5. Nc3 Bg7 6. e3 Ngf6 7. Nge2 h5 8. h3
+O-O 9. b3 Re8 10. Bb2 c6 11. Qd2 e4 12. g4 hxg4 13. hxg4 Nxg4 14. Bxe4 Ndf6 15.
+Bf3 Nh7 16. Nf4 Ng5 17. Bg2 a6 18. O-O-O Bd7 19. e4 b5 20. f3 Nh6 21. c5 dxc5
+22. dxc5 Be6 23. Qe3 Qe7 24. Nxe6 fxe6 25. f4 Ngf7 26. e5 Nf5 27. Qf2 Red8 28.
+Rxd8+ Rxd8 29. Ne4 N7h6 30. Nf6+ Kf7 31. Bf3 a5 32. Kb1 b4 33. Bxc6 Rc8 34. Bb5
+Bxf6 35. exf6 Qxc5 36. Qxc5 Rxc5 37. Bc4 a4 38. Re1 Rc6 39. Bb5 Rb6 40. Bxa4
+Ng4 41. Rc1 Nxf6 42. Rc7+ Ne7 43. Bd4 Rb8 44. Be5 Rc8 45. Rb7 Nfd5 46. Kb2 g5
+47. fxg5 Rg8 48. Bc6 Rxg5 49. Bxd5 Rxe5 50. Bc4 Rh5 51. Rxb4 Rh2+ 52. Ka3 Nc6
+53. Rb6 Nd4 54. b4 Ke7 55. b5 e5 56. Kb4 Kd7 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "7"]
+[White "Martin Gonzalez, Angel"]
+[Black "Fernandez Garcia, Jose Luis"]
+[Result "1/2-1/2"]
+[ECO "C68"]
+[BlackElo "2455"]
+[PlyCount "38"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Qd6 6. d4 exd4 7. Nxd4 Bd7 8.
+Be3 O-O-O 9. Nc3 Nh6 10. h3 Qg6 11. Qf3 f5 12. Rad1 fxe4 13. Qxe4 Re8 14. Qxg6
+hxg6 15. Nf3 Bb4 16. Bd4 Nf5 17. Be5 Be6 18. a3 Bxc3 19. Bxc3 Bc4 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "7"]
+[White "Pomar Salamanca, Arturo"]
+[Black "Cramling, Dan"]
+[Result "1/2-1/2"]
+[ECO "A41"]
+[BlackElo "2420"]
+[PlyCount "56"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 g6 2. Nf3 Bg7 3. g3 d6 4. Bg2 Nd7 5. O-O e5 6. dxe5 dxe5 7. e4 Ngf6 8.
+Nbd2 O-O 9. b3 Nc5 10. Ba3 Nfd7 11. Nc4 Re8 12. Re1 b6 13. Qe2 Bb7 14. Rad1
+Nxe4 15. Qe3 Qc8 16. Bb2 f5 17. h4 a5 18. a4 Re7 19. Ng5 Nec5 20. Bh3 Qf8 21.
+Ba3 h6 22. Nf3 Rae8 23. Bg2 f4 24. Qc3 e4 25. Nd4 Rf7 26. gxf4 Rxf4 27. Qg3 Qf6
+28. Nb5 Rf8 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "8"]
+[White "Cramling, Dan"]
+[Black "Martin Gonzalez, Angel"]
+[Result "1/2-1/2"]
+[ECO "D32"]
+[WhiteElo "2420"]
+[PlyCount "23"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 d5 2. c4 e6 3. Nf3 c5 4. e3 Nf6 5. cxd5 exd5 6. Be2 Nc6 7. O-O cxd4 8.
+Nxd4 Bd6 9. Nc3 O-O 10. Nf3 Re8 11. b3 a6 12. Bb2 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "8"]
+[White "Cramling, Pia"]
+[Black "Pomar Salamanca, Arturo"]
+[Result "1/2-1/2"]
+[ECO "C01"]
+[WhiteElo "2400"]
+[PlyCount "63"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c6 2. c4 e6 3. d4 d5 4. exd5 exd5 5. Nc3 Nf6 6. Nf3 Be7 7. h3 O-O 8. Be2
+Nbd7 9. cxd5 Nxd5 10. Nxd5 cxd5 11. O-O Qb6 12. Qb3 Qxb3 13. axb3 Nf6 14. Bf4
+Bf5 15. Rfc1 Bd8 16. Bc7 a6 17. Ne5 Be7 18. g4 Be6 19. Nd3 Rfc8 20. Bf4 Nd7 21.
+b4 g5 22. Bd2 Rc4 23. b3 Rxc1+ 24. Rxc1 Bf6 25. Be3 a5 26. Rc7 b6 27. f4 gxf4
+28. Nxf4 Nf8 29. Bf3 axb4 30. Nxd5 Ra1+ 31. Kg2 Bg7 32. Nxb6 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "8"]
+[White "Fernandez Garcia, Jose Luis"]
+[Black "Gil Reguera, Juan Carlos"]
+[Result "0-1"]
+[ECO "B52"]
+[WhiteElo "2455"]
+[BlackElo "2380"]
+[PlyCount "172"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 7. Qe2 e6 8.
+d4 cxd4 9. cxd4 d5 10. e5 Ne4 11. Be3 Be7 12. Rd1 O-O 13. Ne1 f5 14. Nd3 Rac8
+15. f3 Ng5 16. Nc3 Nf7 17. Bf2 g5 18. f4 g4 19. Nc5 Bxc5 20. dxc5 Ne7 21. Rac1
+Ng6 22. g3 Nd8 23. Nb5 a6 24. Nd6 Rc7 25. b4 h5 26. Qb2 h4 27. Qb3 Qh7 28. a4
+hxg3 29. Bxg3 Qh6 30. Rf1 Nc6 31. Qb2 Rh7 32. Rce1 a5 33. bxa5 Nh4 34. a6 bxa6
+35. Re3 Kh8 36. Rb3 Nf3+ 37. Kf2 d4 38. Rb7 Ncxe5 39. Rxh7+ Qxh7 40. fxe5 f4
+41. Bxf4 Nxh2 42. Rh1 Rxf4+ 43. Ke2 Qh3 44. Qb8+ Kh7 45. Qb7+ Kg6 46. Qa8 Qe3+
+47. Kd1 Qd3+ 48. Kc1 Qa3+ 49. Kb1 Qb4+ 50. Ka1 Qxa4+ 51. Kb1 Qb3+ 52. Ka1 Qa3+
+53. Kb1 Qb4+ 54. Ka1 Qc3+ 55. Kb1 Qd3+ 56. Ka1 Rf1+ 57. Rxf1 Qxf1+ 58. Kb2 Qe2+
+59. Kb3 Qd3+ 60. Kb4 g3 61. Qe8+ Kg5 62. c6 Qc3+ 63. Ka4 Qa1+ 64. Kb3 Qc3+ 65.
+Ka4 Qc2+ 66. Kb4 g2 67. c7 Qc3+ 68. Ka4 Qa1+ 69. Kb3 g1=Q 70. Qg8+ Kf4 71. Qxg1
+Qxg1 72. c8=Q Qe3+ 73. Kb4 Qxe5 74. Qxa6 Nf3 75. Nc4 Qb8+ 76. Ka3 Qf8+ 77. Kb3
+e5 78. Qe6 Qf5 79. Qh6+ Kg3 80. Nd6 Qg4 81. Qf6 Kg2 82. Nf5 Qf4 83. Qg6+ Kf2
+84. Nd6 Nd2+ 85. Kb4 e4 86. Kc5 e3 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "8"]
+[White "Rodriguez Vargas, Orestes"]
+[Black "Bellon Lopez, Juan Manuel"]
+[Result "1/2-1/2"]
+[ECO "A57"]
+[BlackElo "2430"]
+[PlyCount "32"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. Qc2 bxc4 5. e4 d6 6. Bxc4 g6 7. Nc3 Bg7 8. Nf3
+O-O 9. O-O Ba6 10. Bxa6 Nxa6 11. a3 Rb8 12. Nd2 Nd7 13. Nc4 Ne5 14. Nxe5 Bxe5
+15. Bh6 Re8 16. Rab1 e6 1/2-1/2
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "8"]
+[White "Vehi Bach, Victor Manuel"]
+[Black "Campos Moreno, Javier"]
+[Result "0-1"]
+[ECO "C17"]
+[WhiteElo "2355"]
+[BlackElo "2405"]
+[PlyCount "32"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. Qg4 Ne7 6. Nf3 Nbc6 7. a3 Qa5 8. Bd2
+cxd4 9. axb4 Qxa1+ 10. Nd1 Nf5 11. Bd3 Bd7 12. Bxf5 exf5 13. Qxg7 O-O-O 14.
+Qxf7 Rhe8 15. Qxd5 Nxe5 16. Nxe5 Bc6 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "9"]
+[White "Bellon Lopez, Juan Manuel"]
+[Black "Vehi Bach, Victor Manuel"]
+[Result "1-0"]
+[ECO "A75"]
+[WhiteElo "2430"]
+[BlackElo "2355"]
+[PlyCount "113"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 c5 3. d5 a6 4. a4 e6 5. Nc3 exd5 6. cxd5 d6 7. e4 g6 8. Nf3 Bg7
+9. Be2 Bg4 10. Bf4 Bxf3 11. Bxf3 Qe7 12. O-O Nbd7 13. Re1 O-O 14. Rc1 Ne8 15.
+Qd2 Rb8 16. Be2 Be5 17. Bg5 f6 18. Be3 Ng7 19. f4 Bxc3 20. bxc3 Qxe4 21. Bf2
+Nb6 22. a5 Nc4 23. Qa2 b5 24. axb6 Nxb6 25. Bxa6 Qa4 26. Qxa4 Nxa4 27. Re4 Nb2
+28. Re7 Rf7 29. Rxf7 Kxf7 30. Rb1 Ne8 31. f5 Rb6 32. Be2 Na4 33. Rc1 Rb2 34.
+Kf1 Nb6 35. c4 Nd7 36. Ra1 Rb7 37. Bg3 Ne5 38. Ra8 Ng7 39. fxg6+ hxg6 40. Bxe5
+fxe5 41. g4 g5 42. Bd3 Rb3 43. Ra7+ Kf6 44. Bh7 Rf3+ 45. Ke1 Rf4 46. h3 Rxc4
+47. Rd7 Ne8 48. Bg8 Rb4 49. Bf7 Ng7 50. Bh5 Nxh5 51. Rxd6+ Kf7 52. gxh5 Rh4 53.
+h6 Rxh3 54. h7 Kg7 55. Rd7+ Kg6 56. Rc7 Rh1+ 57. Kf2 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "9"]
+[White "Campos Moreno, Javier"]
+[Black "Fernandez Garcia, Jose Luis"]
+[Result "0-1"]
+[ECO "D87"]
+[WhiteElo "2405"]
+[BlackElo "2455"]
+[PlyCount "76"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8.
+Ne2 Nc6 9. Be3 O-O 10. O-O Bg4 11. f3 Na5 12. Bd5 Bd7 13. Rb1 Qc7 14. dxc5 e6
+15. Bb3 Bb5 16. Qc2 Rfd8 17. Rfd1 Bf8 18. Nd4 Bc4 19. Bg5 Rdc8 20. c6 Bxb3 21.
+axb3 Nxc6 22. Qf2 Nxd4 23. cxd4 Qb6 24. Be3 Rc3 25. Qe1 Rac8 26. b4 a6 27. Kf2
+Rc2+ 28. Kg3 R8c3 29. Rd2 Qc7+ 30. Bf4 Qc4 31. Rxc2 Rxc2 32. Qd1 h6 33. h4 Qa2
+34. Qf1 Rxg2+ 35. Qxg2 Qxb1 36. d5 exd5 37. exd5 Qxb4 38. Qa2 Be7 0-1
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "9"]
+[White "Martin Gonzalez, Angel"]
+[Black "Cramling, Pia"]
+[Result "1-0"]
+[ECO "B85"]
+[BlackElo "2400"]
+[PlyCount "79"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. e4 c5 2. Nf3 e6 3. Nc3 a6 4. d4 cxd4 5. Nxd4 Qc7 6. f4 Nc6 7. Be2 d6 8. Be3
+Nf6 9. O-O Be7 10. Qe1 O-O 11. Qg3 Nxd4 12. Bxd4 b5 13. a3 Bb7 14. Kh1 Bc6 15.
+Rae1 Qb7 16. Bd3 b4 17. axb4 Qxb4 18. Ne2 Qb7 19. e5 Nh5 20. Qh3 g6 21. Ng3
+dxe5 22. Bxe5 Ng7 23. Ne4 f6 24. Bc3 Bd5 25. Re2 a5 26. Qh4 Nf5 27. Qe1 a4 28.
+Ng3 Rf7 29. Be4 Nxg3+ 30. hxg3 Ra6 31. g4 a3 32. bxa3 Rxa3 33. Bxd5 Qxd5 34.
+Rf3 h5 35. Rd3 Qc5 36. g5 fxg5 37. Rxe6 Rxf4 38. Rxe7 Rh4+ 39. Qxh4 Qxe7 40.
+Qc4+ 1-0
+
+[Event "Vulca Int"]
+[Site "Barcelona"]
+[Date "1986.??.??"]
+[Round "9"]
+[White "Pomar Salamanca, Arturo"]
+[Black "Rodriguez Vargas, Orestes"]
+[Result "1/2-1/2"]
+[ECO "D56"]
+[PlyCount "30"]
+[EventDate "1986.07.??"]
+[Source "ChessBase"]
+[SourceDate "2001.11.25"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 Ne4 8. Bxe7
+Qxe7 9. Rc1 c6 10. Bd3 Nxc3 11. Rxc3 Nd7 12. O-O dxc4 13. Bxc4 e5 14. dxe5 Nxe5
+15. Nxe5 Qxe5 1/2-1/2
+
