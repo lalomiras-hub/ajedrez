@@ -1,0 +1,84 @@
+﻿[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "Eslon, Jaan"]
+[Black "Sulava, Menad"]
+[Result "0-1"]
+[ECO "B08"]
+[PlyCount "62"]
+[GameId "2364207101861462"]
+[EventDate "1987.04.??"]
+
+1. d4 g6 2. e4 Bg7 3. Nf3 d6 4. Be2 Nf6 5. Nc3 O-O 6. h3 c6 7. a4 Qc7 8. a5 e5 9. dxe5 dxe5 10. Be3 Nh5 11. g3 Rd8 12. Nd2 Nf6 13. Bc4 Nbd7 14. Qb1 Nf8 15. Qa2 Ne6 16. O-O-O Bd7 17. f4 b5 18. Bb3 exf4 19. gxf4 Nxf4 20. Bxf7+ Kh8 21. Nf3 b4 22. e5 bxc3 23. Bxf4 cxb2+ 24. Qxb2 Rab8 25. Bb3 Nd5 26. Bh2 Bh6+ 27. Kb1 Rxb3 28. cxb3 Bf5+ 29. Ka1 Qxa5+ 30. Qa2 Qxa2+ 31. Kxa2 Nc3+ 0-1
+
+[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "Eslon, Jaan"]
+[Black "Rivera, D.."]
+[Result "1-0"]
+[ECO "A43"]
+[PlyCount "55"]
+[GameId "2364207101861461"]
+[EventDate "1987.04.??"]
+
+1. d4 Nf6 2. Nf3 c5 3. d5 d6 4. Nc3 g6 5. e4 Bg7 6. Bb5+ Nfd7 7. Be2 O-O 8. O-O Na6 9. Re1 Nc7 10. Bf1 Rb8 11. a4 a6 12. a5 b5 13. axb6 Nxb6 14. Bg5 Bg4 15. h3 Bxf3 16. Qxf3 Nd7 17. Nd1 h6 18. Bd2 Nb5 19. c3 Nc7 20. Qg3 Kh7 21. Bc1 Bf6 22. Ne3 h5 23. Nc4 Nb6 24. Na5 Qd7 25. Nc6 Ra8 26. c4 Ne6 27. e5 Bg7 28. Bd3 1-0
+
+[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "Garcia, Carlos"]
+[Black "De la Cruz, Jesus"]
+[Result "1/2-1/2"]
+[ECO "B06"]
+[PlyCount "33"]
+[GameId "2364207101861463"]
+[EventDate "1987.04.??"]
+
+1. e4 c5 2. c3 g6 3. d4 Bg7 4. dxc5 Qc7 5. Be3 Na6 6. Na3 Nxc5 7. Nb5 Qc6 8. Qd5 Ne6 9. Nxa7 Bxc3+ $1 10. Kd1 Bxb2 11. Nxc6 dxc6 12. Qb3 Bxa1 13. Nf3 Bg7 14. Bd3 Nf6 15. h3 O-O 16. Ke2 Nd7 17. Rc1 1/2-1/2
+
+[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "Manor"]
+[Black "San Segundo Carrillo, Pablo"]
+[Result "0-1"]
+[ECO "A56"]
+[PlyCount "110"]
+[GameId "2364207101865560"]
+[EventDate "1987.04.??"]
+
+1. d4 Nf6 2. c4 c5 3. d5 a6 4. a4 e5 5. Nc3 d6 6. e4 Be7 7. Bd3 O-O 8. h3 Ne8 9. Nf3 g6 10. g4 Ng7 11. Bh6 Nd7 12. Qc2 Nf6 13. Ne2 Kh8 14. Ng3 Ng8 15. Bd2 Bd7 16. a5 Qc8 17. Ra3 Rb8 18. Ke2 f5 19. gxf5 gxf5 20. exf5 Nxf5 21. Nxf5 Bxf5 22. Bxf5 Rxf5 23. Rb3 Qd7 24. h4 Rbf8 25. Rh2 Qe8 26. Qe4 Qh5 27. Bg5 Rf4 28. Bxf4 Rxf4 29. Qe3 Nf6 30. Rxb7 Ng4 31. Rb8+ Bf8 32. Qxf4 exf4 33. Rg2 Qf5 34. Rxg4 Qxg4 35. Rxf8+ Kg7 36. Re8 Qg6 37. Re7+ Kf8 38. Re6 Qc2+ 39. Nd2 Qxb2 40. f3 Qc3 41. Rxd6 Qxa5 42. Re6 Qa1 43. h5 a5 44. h6 a4 45. Ne4 Qb2+ 46. Kf1 a3 47. Nd6 Qc1+ 48. Kg2 Qe3 49. Nf5 Qxe6 50. dxe6 a2 51. Kh3 a1=Q 52. e7+ Kf7 53. Kg4 Qe5 54. Kg5 Qb8 55. Kg4 Kf6 0-1
+
+[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "San Segundo Carrillo, Pablo"]
+[Black "Campos Moreno, Javier B"]
+[Result "1-0"]
+[ECO "D27"]
+[PlyCount "73"]
+[GameId "2364207101865561"]
+[EventDate "1987.04.??"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 dxc4 4. e3 e6 5. Bxc4 a6 6. a4 c5 7. O-O Nc6 8. Nc3 cxd4 9. exd4 Be7 10. h3 O-O 11. Be3 Nb4 12. Ne5 Bd7 13. Qf3 Bc6 14. Nxc6 bxc6 15. Rac1 Qa5 16. b3 Nfd5 17. Ne4 Rad8 18. Nc5 Bxc5 19. dxc5 Nxe3 20. Qxe3 Qc7 21. f4 Nd5 22. Qf2 a5 23. Rce1 g6 24. Re5 Nf6 25. Rfe1 Rd7 26. Qh4 Qd8 27. Qg3 Kh8 28. Qf3 Qc7 29. Qc3 Kg8 30. g4 Rfd8 31. Rxe6 fxe6 32. Qxf6 Rg7 33. Rxe6 Kh8 34. Rxc6 Qb8 35. Rd6 Rf8 36. Qd4 Qc7 37. Be6 1-0
+
+[Event "Casino Gran Madrid op"]
+[Site "Torrelodones"]
+[Date "1987.??.??"]
+[Round "?"]
+[White "Torres"]
+[Black "Eslon, Jaan"]
+[Result "0-1"]
+[ECO "B81"]
+[PlyCount "48"]
+[GameId "2364207101865562"]
+[EventDate "1987.04.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 e6 7. g4 d5 8. Bg5 dxe4 9. Nxe4 $2 Qa5+ 10. Qd2 Qe5 11. O-O-O $2 Nxe4 12. Qe3 Qxg5 13. f4 Qa5 14. Qxe4 Be7 15. Bc4 Qc7 16. Bb3 O-O 17. Rhe1 Nc6 18. f5 Nxd4 19. Rxd4 Bf6 20. Rd3 exf5 21. gxf5 Bd7 22. Rg1 Bc6 23. Qc4 Qe5 24. Rdg3 Qxb2+ 0-1
+
